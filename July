@@ -1,0 +1,5 @@
+data-analyst-journey/
+├── README.md              ← توضیح مسیر یادگیری و پیشرفتت
+├── sql-practice/
+│   ├── sqlzoo/            ← جواب تمرین‌های SQLZoo
+│   └── mode-tutorial/     ← کوئری‌های Mode Tutorial
